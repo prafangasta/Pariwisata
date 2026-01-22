@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TripLog</title>
+
+  <link rel="shortcut icon" href="./assets/images/logo-blue.png" type="image/png">
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header" data-header>
+
+  <div class="overlay" data-overlay></div>
+
+  <div class="header-top">
+    <div class="container">
+
+      <a href="#home" class="logo">
+        <img src="./assets/images/logo-blue.png" alt="TripLog Logo" style="height:45px;">
+      </a>
+
+      <a href="tel:+6281234567890" class="helpline-box">
+        <div class="icon-box">
+          <ion-icon name="call-outline"></ion-icon>
+        </div>
+        <div class="wrapper">
+          <p class="helpline-title">Hubungi Kami :</p>
+          <p class="helpline-number">+62 812 3456 7890</p>
+        </div>
+      </a>
+
+      <div class="header-btn-group">
+        <button class="nav-open-btn" aria-label="Open Menu" data-nav-open-btn>
+          <ion-icon name="menu-outline"></ion-icon>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="header-bottom">
+    <div class="container">
+
+      <nav class="navbar" data-navbar>
+        <div class="navbar-top">
+          <button class="nav-close-btn" aria-label="Close Menu" data-nav-close-btn>
+            <ion-icon name="close-outline"></ion-icon>
+          </button>
+        </div>
+
+        <ul class="navbar-list">
+          <li><a href="#home" class="navbar-link" data-nav-link>Home</a></li>
+          <li><a href="#about" class="navbar-link" data-nav-link>About</a></li>
+          <li><a href="#destination" class="navbar-link" data-nav-link>Destination</a></li>
+          <li><a href="#recommendation" class="navbar-link" data-nav-link>Recommendation</a></li>
+          <li><a href="#contact" class="navbar-link" data-nav-link>Contact</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </div>
+
+</header>
+
+<section class="hero" id="home">
+  <div class="container">
+
+    <h2 class="h1 hero-title">
+      TripLog <br>
+      Sistem Rekomendasi Wisata Yogyakarta
+    </h2>
+
+    <p class="hero-text">
+      Temukan destinasi wisata terbaik di Daerah Istimewa Yogyakarta
+      berdasarkan kategori dan kata kunci pilihan Anda.
+    </p>
+
+    <div class="btn-group">
+      <a href="#recommendation" class="btn btn-primary">Cari Rekomendasi</a>
+      <a href="#destination" class="btn btn-secondary">Lihat Destinasi</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+
+    <figure class="about-banner">
+      <img src="./assets/images/about-banner.jpg" alt="Tentang TripLog">
+    </figure>
+
+    <div class="about-content">
+      <p class="section-subtitle">About TripLog</p>
+
+      <h2 class="h2 section-title">
+        Sistem Rekomendasi Wisata Berbasis Data
+      </h2>
+
+      <p class="section-text">
+        TripLog adalah sistem rekomendasi wisata yang dirancang untuk membantu
+        pengguna menemukan destinasi wisata terbaik di Daerah Istimewa Yogyakarta
+        secara cepat, akurat, dan relevan.
+      </p>
+
+      <p class="section-text">
+        Rekomendasi diberikan berdasarkan kategori wisata dan kata kunci spesifik
+        seperti pantai, candi, taman, hutan, dan lokasi religi agar pengguna dapat
+        menentukan tujuan perjalanan dengan lebih mudah.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="popular" id="destination">
+
+  <div class="container">
+
+    <p class="section-subtitle">Explore Destination</p>
+
+    <h2 class="h2 section-title">
+      Destinasi Wisata Unggulan Yogyakarta
+    </h2>
+
+    <p class="section-text">
+      Berikut adalah beberapa destinasi wisata unggulan yang sering menjadi
+      rekomendasi utama dalam sistem TripLog.
+    </p>
+
+    <ul class="popular-list">
+
+      <li>
+        <div class="popular-card">
+          <figure class="card-img">
+            <img src="./assets/images/malioboro.jpg" alt="Malioboro">
+          </figure>
+
+          <div class="card-content">
+            <div class="card-rating">
+              ★★★★★
+            </div>
+
+            <p class="card-subtitle">Wisata Kota</p>
+
+            <h3 class="h3 card-title">
+              Malioboro
+            </h3>
+
+            <p class="card-text">
+              Kawasan ikonik pusat Kota Yogyakarta yang terkenal dengan budaya,
+              kuliner khas, dan pusat oleh-oleh.
+            </p>
+          </div>
+        </div>
+      </li>
+
+      <li>
+        <div class="popular-card">
+          <figure class="card-img">
+            <img src="./assets/images/prambanan.jpg" alt="Candi Prambanan">
+          </figure>
+
+          <div class="card-content">
+            <div class="card-rating">
+              ★★★★☆
+            </div>
+
+            <p class="card-subtitle">Wisata Budaya</p>
+
+            <h3 class="h3 card-title">
+              Candi Prambanan
+            </h3>
+
+            <p class="card-text">
+              Kompleks candi Hindu terbesar di Indonesia dan warisan budaya dunia
+              yang menjadi destinasi wisata sejarah favorit.
+            </p>
+          </div>
+        </div>
+      </li>
+
+      <li>
+        <div class="popular-card">
+          <figure class="card-img">
+            <img src="./assets/images/parangtritis.jpg" alt="Pantai Parangtritis">
+          </figure>
+
+          <div class="card-content">
+            <div class="card-rating">
+              ★★★★☆
+            </div>
+
+            <p class="card-subtitle">Wisata Alam</p>
+
+            <h3 class="h3 card-title">
+              Pantai Parangtritis
+            </h3>
+
+            <p class="card-text">
+              Pantai legendaris Yogyakarta dengan panorama laut selatan,
+              sunset indah, serta nilai budaya lokal.
+            </p>
+          </div>
+        </div>
+      </li>
+
+    </ul>
+
+  </div>
+
+</section>
+
+<section class="tour-search" id="recommendation">
+
+  <div class="container">
+
+    <p class="section-subtitle">Recommendation System</p>
+
+    <h2 class="h2 section-title">
+      Cari Rekomendasi Wisata
+    </h2>
+
+    <p class="section-text">
+      Pilih kategori wisata terlebih dahulu, kemudian tentukan kata kunci
+      yang sesuai. Sistem TripLog akan menampilkan rekomendasi destinasi
+      berdasarkan pilihan Anda.
+    </p>
+
+    <form class="tour-search-form" id="recommendation-form">
+
+      <div class="input-wrapper">
+        <label for="kategori-wisata" class="input-label">
+          Kategori Wisata
+        </label>
+        <select id="kategori-wisata" class="input-field" required>
+          <option value="">-- Pilih Kategori --</option>
+          <option value="alam">Wisata Alam</option>
+          <option value="budaya">Wisata Budaya</option>
+          <option value="buatan">Wisata Buatan</option>
+          <option value="religi">Wisata Religi</option>
+        </select>
+      </div>
+
+      <div class="input-wrapper">
+        <label for="keyword-wisata" class="input-label">
+          Kata Kunci
+        </label>
+        <select id="keyword-wisata" class="input-field" disabled required>
+          <option value="">-- Pilih Kata Kunci --</option>
+        </select>
+      </div>
+
+      <button
+        type="button"
+        class="btn btn-secondary"
+        id="btn-cari-rekomendasi"
+        disabled
+      >
+        Cari Rekomendasi
+      </button>
+
+    </form>
+
+  </div>
+
+</section>
+
+<section class="package" id="recommendation-result">
+
+  <div class="container">
+
+    <p class="section-subtitle">Recommendation Result</p>
+
+    <h2 class="h2 section-title">
+      Hasil Rekomendasi TripLog
+    </h2>
+
+    <p class="section-text">
+      Destinasi wisata ditampilkan berdasarkan kategori dan kata kunci
+      yang Anda pilih.
+    </p>
+
+    <div class="result-header" id="result-header"></div>
+
+    <ul class="package-list" id="hasil-rekomendasi">
+    </ul>
+
+  </div>
+
+</section>
+
+<section class="cta" id="contact">
+
+  <div class="container">
+
+    <div class="cta-content">
+      <p class="section-subtitle">Contact Us</p>
+
+      <h2 class="section-title">
+        Butuh Informasi Lebih Lanjut?
+      </h2>
+
+      <p class="section-text">
+        Tim TripLog siap membantu Anda menemukan destinasi wisata terbaik
+        di Yogyakarta. Hubungi kami untuk informasi lebih lanjut atau
+        kerja sama.
+      </p>
+    </div>
+
+    <div class="cta-actions">
+      <a href="mailto:info@triplog.com" class="btn btn-primary">
+        Hubungi Kami
+      </a>
+
+      <a href="#footer" class="btn btn-secondary">
+        Lihat Kontak Lengkap
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+<footer class="footer" id="footer">
+
+  <div class="footer-top">
+    <div class="container">
+
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <img src="./assets/images/logo-blue.png" alt="TripLog Logo">
+        </a>
+
+        <p class="footer-text">
+          TripLog adalah sistem rekomendasi wisata yang membantu Anda
+          menemukan destinasi terbaik di Yogyakarta secara cepat,
+          tepat, dan informatif.
+        </p>
+      </div>
+
+      <div class="footer-contact">
+        <h4 class="contact-title">Contact</h4>
+
+        <ul>
+          <li class="contact-item">
+            <ion-icon name="call-outline"></ion-icon>
+            <span>+62 812 3456 7890</span>
+          </li>
+
+          <li class="contact-item">
+            <ion-icon name="mail-outline"></ion-icon>
+            <span>info@triplog.com</span>
+          </li>
+
+          <li class="contact-item">
+            <ion-icon name="location-outline"></ion-icon>
+            <span>Bantul, Daerah Istimewa Yogyakarta</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-form">
+        <h4 class="contact-title">Newsletter</h4>
+
+        <p class="form-text">
+          Berlangganan untuk mendapatkan update dan rekomendasi wisata terbaru.
+        </p>
+
+        <form class="form-wrapper">
+          <input
+            type="email"
+            class="input-field"
+            placeholder="Masukkan Email"
+            required
+          >
+
+          <button type="submit" class="btn btn-secondary">
+            Subscribe
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+
+      <p class="copyright">
+        © 2026 TripLog. All rights reserved.
+      </p>
+
+      <ul class="footer-bottom-list">
+        <li><a href="#" class="footer-bottom-link">Privacy Policy</a></li>
+        <li><a href="#" class="footer-bottom-link">Term & Condition</a></li>
+        <li><a href="#" class="footer-bottom-link">FAQ</a></li>
+      </ul>
+
+    </div>
+  </div>
+
+</footer>
+
+<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+<script src="./assets/js/script.js"></script>
+
+</body>
+</html>
